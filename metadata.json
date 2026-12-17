@@ -1,0 +1,6 @@
+{
+  "name": "HotelFlow",
+  "description": "A connected hotel management workspace helping hospitality teams coordinate reservations, rooms, restaurant POS, housekeeping, folios, and operational reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
